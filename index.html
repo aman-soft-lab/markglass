@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Markglass — 심플하고 빠른 마크다운 뷰어</title>
+  <meta name="description" content="심플하고 빠른 macOS 마크다운 뷰어. 1MB 문서도 0.5초 안에 열립니다. 표·수식·Mermaid 다이어그램, Quick Look 미리보기, PDF 내보내기. 무료.">
+  <link rel="alternate" hreflang="ko" href="https://aman-soft-lab.github.io/markglass/">
+  <link rel="alternate" hreflang="en" href="https://aman-soft-lab.github.io/markglass/en/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Markglass — 심플하고 빠른 마크다운 뷰어">
+  <meta property="og:description" content="심플하고 빠른 macOS 마크다운 뷰어. 1MB 문서도 0.5초 안에 열립니다. 무료.">
+  <meta property="og:image" content="https://aman-soft-lab.github.io/markglass/assets/og-ko.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container topbar-inner">
+    <a href="./" class="brand"><img src="assets/icon-128.png" alt=""><span>Markglass</span></a>
+    <div class="topbar-actions">
+      <a class="lang-toggle" href="en/" hreflang="en" lang="en" aria-label="English">
+        <span class="active">한국어</span><span class="sep">/</span><span>English</span>
+      </a>
+      <a href="#install" class="btn-primary">다운로드</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- 첫 화면 -->
+  <section class="hero">
+    <div class="container">
+      <img class="hero-icon" src="assets/icon-512.png" alt="Markglass 아이콘" width="112" height="112">
+      <h1 class="hero-title"><span class="accent">심플하고 빠른</span> 마크다운&nbsp;뷰어.</h1>
+      <p class="hero-subtitle">읽는 데 필요한 것만 담았습니다. 1MB 문서도 0.5초&nbsp;안에&nbsp;열립니다. <br>표·수식·다이어그램까지 문법 그대로 보여 주는 macOS&nbsp;앱.</p>
+
+      <div class="hero-pillars">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>읽던 자리 그대로 이어 보기</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>수식·Mermaid·HTML 표까지</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Finder에서 스페이스바로 미리보기</span>
+      </div>
+
+      <div class="hero-cta">
+        <a href="https://github.com/aman-soft-lab/markglass/releases/latest/download/Markglass.dmg" class="btn-primary btn-lg">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><polyline points="7 10 12 15 17 10"/><path d="M5 21h14"/></svg>
+          다운로드 v1.0.2
+        </a>
+        <p class="hero-meta">macOS 13 이상 · Apple Silicon · 무료 · <a href="#install">설치 방법</a></p>
+      </div>
+
+      <div class="shot shot-hero">
+        <img src="assets/shots/hero-ko.jpg" width="1600" height="1000" alt="Markglass 창: 왼쪽에 목차, 오른쪽에 표·체크리스트·수식이 렌더링된 여행 계획 문서">
+      </div>
+    </div>
+  </section>
+
+  <!-- 기능 -->
+  <section id="features" class="section section-subtle">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">읽는 일에만 집중했습니다</h2>
+        <p class="section-desc">편집기의 복잡함은 덜고, 마크다운 문서를 빠르고 정확하게 읽는 데 필요한 것만 담았습니다.</p>
+      </div>
+
+      <div class="features-grid">
+        <article class="feature-card">
+          <div class="feature-icon"><svg viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+          <h3 class="feature-title">네이티브 렌더러</h3>
+          <p class="feature-desc">대부분의 문서를 웹뷰 없이 macOS 텍스트 엔진으로 바로 그립니다. 1MB 문서도 0.5초 안에 열리고, 다른 편집기에서 고쳐 저장하면 읽던 자리 그대로 새로 그립니다.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon"><svg viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></div>
+          <h3 class="feature-title">Quick Look</h3>
+          <p class="feature-desc">Finder에서 .md 파일을 고르고 스페이스바만 누르면 같은 렌더러로 미리 봅니다. 미리보기 안에서도 그림을 크게 볼 수 있습니다.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon"><svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+          <h3 class="feature-title">수식·다이어그램·코드</h3>
+          <p class="feature-desc">표·체크리스트·각주 같은 확장 문법에 LaTeX 수식, Mermaid 다이어그램, 언어별 코드 강조까지. README에 흔한 HTML 표와 &lt;details&gt;도 그대로 보입니다.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div>
+          <h3 class="feature-title">꼼꼼한 찾기</h3>
+          <p class="feature-desc">표 안 글자까지 찾고, 정규식·단어 단위 찾기를 지원합니다. 찾은 곳은 스크롤 막대 눈금과 목차의 절별 개수로 한눈에 보입니다.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon"><svg viewBox="0 0 24 24"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg></div>
+          <h3 class="feature-title">목차·링크 미리보기</h3>
+          <p class="feature-desc">접고 펴는 목차로 긴 문서를 오가고, 링크에 마우스를 올리면 가리키는 절·각주·다른 문서를 작은 창으로 미리 보여 줍니다.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><polyline points="9 15 12 18 15 15"/></svg></div>
+          <h3 class="feature-title">PDF·서식 그대로 복사</h3>
+          <p class="feature-desc">링크와 책갈피가 살아 있는 PDF로 내보내고, 복사하면 표·코드·수식이 다른 문서 앱에도 서식 그대로 붙습니다.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 화면 -->
+  <section id="screens" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">macOS에 자연스럽게</h2>
+        <p class="section-desc">시스템의 밝은·어두운 모드를 따르고, 앱을 열지 않아도 Finder에서 바로 봅니다.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <figure class="gallery-item">
+          <div class="shot"><img src="assets/shots/dark-ko.jpg" width="1600" height="1000" loading="lazy" alt="어두운 모드의 Markglass 창"></div>
+          <figcaption><span class="label">어두운 모드</span><span class="note">시스템 설정을 따라 바뀝니다. 테마도 세 가지 중에서 고를 수 있습니다.</span></figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <div class="shot"><img src="assets/shots/ql-ko.jpg" width="1600" height="1000" loading="lazy" alt="Finder Quick Look 미리보기 창에 렌더링된 문서"></div>
+          <figcaption><span class="label">Quick Look 미리보기</span><span class="note">Finder에서 스페이스바. 앱과 같은 렌더러입니다.</span></figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <div class="shot"><img src="assets/shots/find-ko.jpg" width="1600" height="1000" loading="lazy" alt="찾기 막대와 강조된 검색 결과, 목차에 표시된 절별 결과 수"></div>
+          <figcaption><span class="label">찾기</span><span class="note">찾은 곳이 강조되고, 목차에는 절마다 찾은 개수가 붙습니다.</span></figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <div class="shot"><img src="assets/shots/zoom-ko.jpg" width="1600" height="1000" loading="lazy" alt="Mermaid 다이어그램을 문서 위에 크게 띄운 화면"></div>
+          <figcaption><span class="label">그림 크게 보기</span><span class="note">그림·다이어그램·수식을 누르면 크게 뜹니다. 확대하고, 앞뒤로 넘겨 보고, 복사·저장할 수 있습니다.</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 설치 -->
+  <section id="install" class="section section-subtle">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">설치</h2>
+        <p class="section-desc">macOS 13 이상, Apple Silicon(M1 이후) Mac에서 동작합니다.</p>
+      </div>
+
+      <div class="install-grid">
+        <div class="install-card">
+          <span class="install-badge">방법 1</span>
+          <h3 class="install-card-title">내려받아 설치</h3>
+          <ol class="steps">
+            <li><p><a href="https://github.com/aman-soft-lab/markglass/releases/latest/download/Markglass.dmg">Markglass.dmg</a>를 내려받아 엽니다.</p></li>
+            <li><p><strong>Markglass</strong>를 <strong>응용 프로그램</strong> 폴더로 끌어다 놓습니다.</p></li>
+            <li><p>처음 열면 macOS가 확인되지 않은 앱이라며 열지 않습니다. 그 창을 닫고 <strong>시스템 설정 → 개인정보 보호 및 보안</strong>에서 아래로 내려 <strong>그래도 열기</strong>를 누르세요. 한 번만 하면 됩니다.</p></li>
+            <li><p>.md 기본 앱으로 설정할지 물으면 <strong>기본 앱으로 설정</strong>을 누르세요. 이제 Finder에서 .md 파일을 더블클릭하면 Markglass로 열립니다.</p></li>
+          </ol>
+          <p class="install-note small">Markglass는 Apple 공증(notarization)을 받지 않은 앱이라, 처음 한 번 직접 허용해야 합니다.</p>
+        </div>
+
+        <div class="install-card">
+          <span class="install-badge">방법 2</span>
+          <h3 class="install-card-title">터미널 한 줄 설치</h3>
+          <p class="install-note">터미널에 붙여 넣으면 최신 판을 받아 응용 프로그램 폴더에 설치하고 Quick Look까지 등록합니다. 위의 확인 과정이 필요 없습니다.</p>
+          <div class="code-box">
+            <code id="install-cmd">curl -fsSL https://aman-soft-lab.github.io/markglass/install.sh | bash</code>
+            <button type="button" class="copy-btn" data-copy="install-cmd" data-copied="복사됨">복사</button>
+          </div>
+          <p class="install-note small">새 판이 나오면 같은 명령으로 업데이트합니다. 스크립트 내용은 <a href="install.sh">install.sh</a>에서 볼 수 있습니다.</p>
+        </div>
+      </div>
+      <p class="install-note small install-footnote">업데이트한 뒤 처음 Quick Look을 쓸 때 "이전에 열었던 버전과 다릅니다" 창이 뜨면 <strong>그래도 열기</strong>를 누르세요. 판이 바뀔 때마다 한 번씩 뜹니다.</p>
+    </div>
+  </section>
+
+  <!-- 단축키 -->
+  <section id="shortcuts" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">단축키</h2>
+        <p class="section-desc">자주 쓰는 기능은 키보드로.</p>
+      </div>
+      <div class="shortcuts-wrap">
+        <table class="shortcuts-table">
+          <tr><td><kbd>⌘F</kbd> <kbd>⌘G</kbd></td><td>찾기 / 다음 결과</td></tr>
+          <tr><td><kbd>⌘E</kbd></td><td>선택한 글자로 찾기</td></tr>
+          <tr><td><kbd>⇧⌘F</kbd></td><td>찾은 줄 모아 보기</td></tr>
+          <tr><td><kbd>⇧⌘T</kbd></td><td>목차 보기·숨기기</td></tr>
+          <tr><td><kbd>⌘[</kbd> <kbd>⌘]</kbd></td><td>뒤로 / 앞으로 (링크·목차로 옮기기 전 자리로)</td></tr>
+          <tr><td><kbd>⌘=</kbd> <kbd>⌘-</kbd> <kbd>⌘0</kbd></td><td>확대 / 축소 / 실제 크기</td></tr>
+          <tr><td><kbd>⌥⌘E</kbd></td><td>편집기에서 열기 (처음 한 번 편집기 앱 선택)</td></tr>
+          <tr><td><kbd>⌘P</kbd> <kbd>⇧⌘E</kbd></td><td>프린트 / PDF로 내보내기</td></tr>
+        </table>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-links">
+      <a href="https://github.com/aman-soft-lab/markglass/releases">변경 기록</a>
+      <a href="licenses.txt">오픈소스 라이선스</a>
+      <a href="mailto:amansoftlab@gmail.com">amansoftlab@gmail.com</a>
+    </div>
+    <div>© 2026 아만소프트 (amansoft)</div>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>

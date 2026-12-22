@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Markglass — A simple, fast Markdown viewer</title>
+  <meta name="description" content="A simple, fast Markdown viewer for macOS. Even a 1 MB document opens in under half a second. Tables, math, Mermaid diagrams, Quick Look and PDF export. Free.">
+  <link rel="alternate" hreflang="ko" href="https://aman-soft-lab.github.io/markglass/">
+  <link rel="alternate" hreflang="en" href="https://aman-soft-lab.github.io/markglass/en/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Markglass — A simple, fast Markdown viewer">
+  <meta property="og:description" content="A simple, fast Markdown viewer for macOS. Free.">
+  <meta property="og:image" content="https://aman-soft-lab.github.io/markglass/assets/og-en.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container topbar-inner">
+    <a href="./" class="brand"><img src="../assets/icon-128.png" alt=""><span>Markglass</span></a>
+    <div class="topbar-actions">
+      <a class="lang-toggle" href="../" hreflang="ko" lang="ko" aria-label="한국어">
+        <span>한국어</span><span class="sep">/</span><span class="active">English</span>
+      </a>
+      <a href="#install" class="btn-primary">Download</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container">
+      <img class="hero-icon" src="../assets/icon-512.png" alt="Markglass icon" width="112" height="112">
+      <h1 class="hero-title">The <span class="accent">simple, fast</span> Markdown viewer.</h1>
+      <p class="hero-subtitle">Only what you need to read. Even 1&nbsp;MB files open in half a&nbsp;second. <br>Tables, math and diagrams, rendered exactly to&nbsp;spec.</p>
+
+      <div class="hero-pillars">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>Picks up right where you left off</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Math, Mermaid &amp; HTML tables</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Press Space in Finder to preview</span>
+      </div>
+
+      <div class="hero-cta">
+        <a href="https://github.com/aman-soft-lab/markglass/releases/latest/download/Markglass.dmg" class="btn-primary btn-lg">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><polyline points="7 10 12 15 17 10"/><path d="M5 21h14"/></svg>
+          Download v1.0.2
+        </a>
+        <p class="hero-meta">macOS 13+ · Apple Silicon · Free · Interface in Korean · <a href="#install">How to install</a></p>
+      </div>
+
+      <div class="shot shot-hero">
+        <img src="../assets/shots/hero-en.jpg" width="1600" height="1000" alt="Markglass window with an outline sidebar and a rendered trip plan with a table, checklist and math">
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="section section-subtle">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Made for reading</h2>
+        <p class="section-desc">No editor clutter. Just what you need to read Markdown fast and accurately.</p>
+      </div>
+
+      <div class="features-grid">
+        <article class="feature-card">
+          <div class="feature-icon"><svg viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+          <h3 class="feature-title">Native renderer</h3>
+          <p class="feature-desc">Most documents are drawn directly with the macOS text engine, no web view needed. A 1&nbsp;MB document opens in under half a second, and when you save changes in your editor it refreshes without losing your place.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon"><svg viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></div>
+          <h3 class="feature-title">Quick Look</h3>
+          <p class="feature-desc">Select a .md file in Finder and press Space for a preview drawn by the same renderer. You can even zoom into images inside the preview.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon"><svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+          <h3 class="feature-title">Math, diagrams &amp; code</h3>
+          <p class="feature-desc">Extended syntax like tables, task lists and footnotes, plus LaTeX math, Mermaid diagrams and syntax highlighting. HTML tables and &lt;details&gt; common in READMEs render too.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div>
+          <h3 class="feature-title">Thorough find</h3>
+          <p class="feature-desc">Searches inside tables, with regex and whole-word options. Matches show up as scroll bar ticks and as per-section counts in the outline.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon"><svg viewBox="0 0 24 24"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg></div>
+          <h3 class="feature-title">Outline &amp; link previews</h3>
+          <p class="feature-desc">Move through long documents with a collapsible outline. Hover a link to preview the section, footnote or other document it points to.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><polyline points="9 15 12 18 15 15"/></svg></div>
+          <h3 class="feature-title">PDF &amp; rich copy</h3>
+          <p class="feature-desc">Export PDFs with working links and bookmarks. Copy, and tables, code and math paste into other document apps with formatting intact.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="screens" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">At home on macOS</h2>
+        <p class="section-desc">Follows your light or dark appearance, and works right in Finder without opening the app.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <figure class="gallery-item">
+          <div class="shot"><img src="../assets/shots/dark-en.jpg" width="1600" height="1000" loading="lazy" alt="Markglass window in dark mode"></div>
+          <figcaption><span class="label">Dark mode</span><span class="note">Follows the system setting. Choose from three themes.</span></figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <div class="shot"><img src="../assets/shots/ql-en.jpg" width="1600" height="1000" loading="lazy" alt="Document rendered in a Finder Quick Look preview"></div>
+          <figcaption><span class="label">Quick Look preview</span><span class="note">Press Space in Finder. Same renderer as the app.</span></figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <div class="shot"><img src="../assets/shots/find-en.jpg" width="1600" height="1000" loading="lazy" alt="Find bar with highlighted matches and per-section counts in the outline"></div>
+          <figcaption><span class="label">Find</span><span class="note">Matches are highlighted, with counts for each section in the outline.</span></figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <div class="shot"><img src="../assets/shots/zoom-en.jpg" width="1600" height="1000" loading="lazy" alt="A Mermaid diagram enlarged over the document"></div>
+          <figcaption><span class="label">Image viewer</span><span class="note">Click any image, diagram or equation to enlarge it. Zoom, flip through, copy or save.</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="install" class="section section-subtle">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Install</h2>
+        <p class="section-desc">Requires macOS 13 or later on an Apple Silicon (M1 or newer) Mac. The interface is currently in Korean.</p>
+      </div>
+
+      <div class="install-grid">
+        <div class="install-card">
+          <span class="install-badge">OPTION 1</span>
+          <h3 class="install-card-title">Download</h3>
+          <ol class="steps">
+            <li><p>Download and open <a href="https://github.com/aman-soft-lab/markglass/releases/latest/download/Markglass.dmg">Markglass.dmg</a>.</p></li>
+            <li><p>Drag <strong>Markglass</strong> into your <strong>Applications</strong> folder.</p></li>
+            <li><p>The first time you open it, macOS blocks it as an unverified app. Close that dialog, go to <strong>System Settings → Privacy &amp; Security</strong>, scroll down and click <strong>Open Anyway</strong>. You only need to do this once.</p></li>
+            <li><p>When asked whether to make Markglass the default app for .md files, click the first button (<strong>기본 앱으로 설정</strong>, “Set as default app”). Double-clicking a .md file in Finder now opens it in Markglass.</p></li>
+          </ol>
+          <p class="install-note small">Markglass is not notarized by Apple, so you need to allow it once yourself.</p>
+        </div>
+
+        <div class="install-card">
+          <span class="install-badge">OPTION 2</span>
+          <h3 class="install-card-title">One-line install</h3>
+          <p class="install-note">Paste this into Terminal. It downloads the latest version, installs it in Applications and registers Quick Look, with no confirmation step.</p>
+          <div class="code-box">
+            <code id="install-cmd">curl -fsSL https://aman-soft-lab.github.io/markglass/install.sh | bash</code>
+            <button type="button" class="copy-btn" data-copy="install-cmd" data-copied="Copied">Copy</button>
+          </div>
+          <p class="install-note small">Run the same command to update. You can read the script first at <a href="../install.sh">install.sh</a>.</p>
+        </div>
+      </div>
+      <p class="install-note small install-footnote">After an update, the first time you use Quick Look macOS may say the extension differs from the version you opened before. Click <strong>Open Anyway</strong>. This happens once per version.</p>
+    </div>
+  </section>
+
+  <section id="shortcuts" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Keyboard shortcuts</h2>
+        <p class="section-desc">Everyday actions, from the keyboard.</p>
+      </div>
+      <div class="shortcuts-wrap">
+        <table class="shortcuts-table">
+          <tr><td><kbd>⌘F</kbd> <kbd>⌘G</kbd></td><td>Find / next match</td></tr>
+          <tr><td><kbd>⌘E</kbd></td><td>Use selection for find</td></tr>
+          <tr><td><kbd>⇧⌘F</kbd></td><td>List all matching lines</td></tr>
+          <tr><td><kbd>⇧⌘T</kbd></td><td>Show or hide the outline</td></tr>
+          <tr><td><kbd>⌘[</kbd> <kbd>⌘]</kbd></td><td>Back / forward (to where you were before a jump)</td></tr>
+          <tr><td><kbd>⌘=</kbd> <kbd>⌘-</kbd> <kbd>⌘0</kbd></td><td>Zoom in / zoom out / actual size</td></tr>
+          <tr><td><kbd>⌥⌘E</kbd></td><td>Open in your editor (pick one the first time)</td></tr>
+          <tr><td><kbd>⌘P</kbd> <kbd>⇧⌘E</kbd></td><td>Print / export as PDF</td></tr>
+        </table>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-links">
+      <a href="https://github.com/aman-soft-lab/markglass/releases">Release notes</a>
+      <a href="../licenses.txt">Open source licenses</a>
+      <a href="mailto:amansoftlab@gmail.com">amansoftlab@gmail.com</a>
+    </div>
+    <div>© 2026 amansoft</div>
+  </div>
+</footer>
+
+<script src="../assets/site.js"></script>
+</body>
+</html>
