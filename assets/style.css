@@ -239,6 +239,8 @@ kbd {
 .footer-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px; font-size: 0.88rem; color: var(--text-tertiary); }
 .footer-links { display: flex; flex-wrap: wrap; gap: 20px; }
 .footer-links a:hover { color: var(--text-primary); }
+.footer-legal { margin-top: 20px; display: flex; flex-direction: column; gap: 6px; font-size: 0.8rem; line-height: 1.6; color: var(--text-tertiary); word-break: keep-all; }
+.footer-legal strong { color: var(--text-secondary); font-weight: 600; margin-right: 6px; }
 
 @media (max-width: 900px) {
   .features-grid { grid-template-columns: repeat(2, 1fr); }
