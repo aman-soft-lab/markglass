@@ -3,6 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    // 브라우저 언어가 한국어가 아니면 영어 페이지로. 직접 고른 언어(site.js 가 저장)가 먼저다.
+    // 검색 로봇은 옮기지 않는다: 영어로 접속하므로 한국어 페이지가 검색에서 빠질 수 있다.
+    (function () {
+      var lang = null;
+      try { lang = localStorage.getItem("lang"); } catch (e) {}
+      // 영어 페이지에서 "한국어"를 눌러 온 경우 (저장이 막힌 브라우저에서도 되돌려 보내지 않게)
+      if (document.referrer === new URL("en/", location.href).href) lang = "ko";
+      if (!lang) lang = /^ko\b/i.test(navigator.language || "") ? "ko" : "en";
+      if (lang === "en" && !/bot|crawl|spider/i.test(navigator.userAgent)) {
+        location.replace("en/" + location.search + location.hash);
+      }
+    })();
+  </script>
   <title>Markglass — 심플하고 빠른 마크다운 뷰어</title>
   <meta name="description" content="심플하고 빠른 macOS 마크다운 뷰어. 1MB 문서도 0.5초 안에 열립니다. 표·수식·Mermaid 다이어그램, Quick Look 미리보기, PDF 내보내기. 무료.">
   <link rel="alternate" hreflang="ko" href="https://aman-soft-lab.github.io/markglass/">

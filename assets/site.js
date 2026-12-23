@@ -13,3 +13,10 @@ document.querySelectorAll("[data-copy]").forEach(function (btn) {
     });
   });
 });
+
+// 직접 고른 언어 기억 (index.html 의 자동 전환이 읽는다)
+document.querySelectorAll(".lang-toggle").forEach(function (link) {
+  link.addEventListener("click", function () {
+    try { localStorage.setItem("lang", link.hreflang); } catch (e) {}
+  });
+});
