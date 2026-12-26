@@ -30,7 +30,7 @@ Markglass는 읽는 데 필요한 것만 담은 macOS 마크다운 뷰어입니�
 
 ## 설치
 
-macOS 13 이상, Apple Silicon Mac에서 동작합니다. 화면은 한국어입니다.
+macOS 13 이상, Apple Silicon Mac에서 동작합니다. 화면은 한국어·영어이며 Mac의 언어 설정을 따릅니다.
 
 **내려받아 설치**
 1. [Releases](https://github.com/aman-soft-lab/markglass/releases/latest)에서 `Markglass.dmg`를 받아 엽니다.
@@ -60,7 +60,7 @@ Markglass is a Markdown viewer for macOS with only what you need to read.
 
 ## Install
 
-Requires macOS 13 or later on an Apple Silicon Mac. The interface is in Korean.
+Requires macOS 13 or later on an Apple Silicon Mac. The interface is in English and Korean, following your Mac’s language.
 
 **Download**
 1. Download `Markglass.dmg` from [Releases](https://github.com/aman-soft-lab/markglass/releases/latest) and open it.
