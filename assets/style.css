@@ -236,7 +236,22 @@ kbd {
   background: var(--bg-kbd); border: 1px solid var(--border-strong); border-bottom-width: 2px; border-radius: 6px;
 }
 
-/* 7. 바닥글 */
+/* 7. 후원: 컴퓨터에서는 QR, 휴대폰에서는 버튼 (카카오페이 송금은 휴대폰에서만 된다) */
+.support-header { margin-bottom: 32px; }
+.support-header .section-desc { text-wrap: balance; }
+.support-header .section-desc + .section-desc { margin-top: 14px; }
+.support-header strong { color: var(--text-primary); font-weight: 600; }
+.support-card { display: flex; flex-direction: column; align-items: center; gap: 16px; text-align: center; }
+.support-qr { width: 200px; height: 200px; border-radius: var(--radius-md); border: 1px solid var(--border-subtle); }
+.support-scan { font-size: 0.94rem; color: var(--text-secondary); word-break: keep-all; }
+.support-note { font-size: 0.85rem; color: var(--text-tertiary); word-break: keep-all; text-wrap: balance; }
+.support-link { display: none; }
+@media (hover: none) and (pointer: coarse) {
+  .support-qr, .support-scan { display: none; }
+  .support-link { display: inline-flex; }
+}
+
+/* 8. 바닥글 */
 .footer { border-top: 1px solid var(--border-subtle); padding: 40px 0 48px; }
 .footer-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px; font-size: 0.88rem; color: var(--text-tertiary); }
 .footer-links { display: flex; flex-wrap: wrap; gap: 20px; }

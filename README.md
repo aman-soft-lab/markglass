@@ -43,6 +43,23 @@ curl -fsSL https://aman-soft-lab.github.io/markglass/install.sh | bash
 ```
 스크립트 내용은 [install.sh](install.sh)에서 볼 수 있습니다.
 
+## 후원
+
+**Markglass가 도움이 되셨나요?**
+
+Markglass는 개인 개발자가 만들고 운영하는 무료 앱입니다.
+광고도, 사용 정보 수집도 없습니다.
+
+더 좋은 앱으로 꾸준히 발전시켜 나갈 수 있도록 작은 응원을 보내주세요.
+**1,000원의 후원도 정말 큰 힘이 됩니다.**
+
+사용해 주셔서 감사합니다.
+
+<img src="assets/kakaopay-qr.svg" width="180" alt="카카오페이 송금 QR 코드">
+
+휴대폰 카메라로 QR 코드를 찍거나, 휴대폰에서 [카카오페이로 응원하기](https://qr.kakaopay.com/FRxHvgv8U)를 누르세요.
+후원은 선택입니다. 후원하지 않아도 모든 기능을 똑같이 쓸 수 있습니다.
+
 ## 이 저장소
 
 이 저장소에는 소개 사이트와 설치 스크립트, 배포 파일(Releases)만 있습니다. 앱 소스 코드는 공개하지 않습니다.
