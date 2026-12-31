@@ -18,18 +18,18 @@
     })();
   </script>
   <title>Markglass — 심플하고 빠른 마크다운 뷰어</title>
-  <meta name="description" content="심플하고 빠른 macOS 마크다운 뷰어. 1MB 문서도 0.5초 안에 열립니다. 표·수식·Mermaid 다이어그램, Quick Look 미리보기, PDF 내보내기. 무료.">
+  <meta name="description" content="심플하고 빠른 macOS·Windows 마크다운 뷰어. 1MB 문서도 0.5초 안에 열립니다. 표·수식·Mermaid 다이어그램, Finder·탐색기 미리보기, PDF 내보내기. 무료.">
   <link rel="alternate" hreflang="ko" href="https://aman-soft-lab.github.io/markglass/">
   <link rel="alternate" hreflang="en" href="https://aman-soft-lab.github.io/markglass/en/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Markglass — 심플하고 빠른 마크다운 뷰어">
-  <meta property="og:description" content="심플하고 빠른 macOS 마크다운 뷰어. 1MB 문서도 0.5초 안에 열립니다. 무료.">
+  <meta property="og:description" content="심플하고 빠른 macOS·Windows 마크다운 뷰어. 1MB 문서도 0.5초 안에 열립니다. 무료.">
   <meta property="og:image" content="https://aman-soft-lab.github.io/markglass/assets/og-ko.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
-  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/style.css?v=2">
 </head>
 <body>
 
@@ -51,21 +51,34 @@
     <div class="container">
       <img class="hero-icon" src="assets/icon-512.png" alt="Markglass 아이콘" width="112" height="112">
       <h1 class="hero-title"><span class="accent">심플하고 빠른</span> 마크다운&nbsp;뷰어.</h1>
-      <p class="hero-subtitle">읽는 데 필요한 것만 담았습니다. 1MB 문서도 0.5초&nbsp;안에&nbsp;열립니다. <br>표·수식·다이어그램까지 문법 그대로 보여 주는 macOS&nbsp;앱.</p>
+      <p class="hero-subtitle">읽는 데 필요한 것만 담았습니다. 1MB 문서도 0.5초&nbsp;안에&nbsp;열립니다. <br>표·수식·다이어그램까지 문법 그대로 보여 주는 macOS·Windows&nbsp;앱.</p>
 
       <div class="hero-pillars">
         <span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>읽던 자리 그대로 이어 보기</span>
         <span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>수식·Mermaid·HTML 표까지</span>
-        <span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Finder에서 스페이스바로 미리보기</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Finder·탐색기에서 바로 미리보기</span>
       </div>
 
       <div class="hero-cta">
-        <a href="https://github.com/aman-soft-lab/markglass/releases/latest/download/Markglass.dmg" class="btn-primary btn-lg">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><polyline points="7 10 12 15 17 10"/><path d="M5 21h14"/></svg>
-          다운로드 <span data-release-ver>v1.0.8</span>
-        </a>
-        <p class="hero-release"><span data-release-ver>v1.0.8</span> · <time data-release-date datetime="2026-12-27">2026년 12월 27일</time> 출시 · <a href="https://github.com/aman-soft-lab/markglass/releases/latest" data-release-link>변경 사항</a></p>
-        <p class="hero-meta">macOS 13 이상 · Apple Silicon · 무료 · <a href="#install">설치 방법</a></p>
+        <div class="hero-downloads">
+          <div class="hero-dl hero-dl-mac">
+            <a href="https://github.com/aman-soft-lab/markglass/releases/latest/download/Markglass.dmg" data-release-asset="dmg" class="btn-primary btn-lg">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><polyline points="7 10 12 15 17 10"/><path d="M5 21h14"/></svg>
+              macOS용 다운로드
+            </a>
+            <p class="hero-release"><span data-release-ver="mac">v1.0.8</span> · <time data-release-date="mac" datetime="2026-12-27">2026년 12월 27일</time> 출시 · <a href="https://github.com/aman-soft-lab/markglass/releases/latest" data-release-link="mac">변경 사항</a></p>
+            <p class="hero-meta">macOS 13 이상 · Apple Silicon</p>
+          </div>
+          <div class="hero-dl hero-dl-win">
+            <a href="https://github.com/aman-soft-lab/markglass/releases/download/windows-v1.0.0/Markglass-Setup-1.0.0.exe" data-release-asset="exe" class="btn-primary btn-lg">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><polyline points="7 10 12 15 17 10"/><path d="M5 21h14"/></svg>
+              Windows용 다운로드
+            </a>
+            <p class="hero-release"><span data-release-ver="win">v1.0.0</span> · <time data-release-date="win" datetime="2027-01-01">2027년 1월 1일</time> 출시 · <a href="https://github.com/aman-soft-lab/markglass/releases/tag/windows-v1.0.0" data-release-link="win">변경 사항</a></p>
+            <p class="hero-meta">Windows 10 이상 · 64비트(x64)</p>
+          </div>
+        </div>
+        <p class="hero-meta">무료 · 한국어·영어 · <a href="#install">설치 방법</a></p>
       </div>
 
       <div class="shot shot-hero">
@@ -86,12 +99,12 @@
         <article class="feature-card">
           <div class="feature-icon"><svg viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
           <h3 class="feature-title">네이티브 렌더러</h3>
-          <p class="feature-desc">대부분의 문서를 웹뷰 없이 macOS 텍스트 엔진으로 바로 그립니다. 1MB 문서도 0.5초 안에 열리고, 다른 편집기에서 고쳐 저장하면 읽던 자리 그대로 새로 그립니다.</p>
+          <p class="feature-desc">대부분의 문서를 웹뷰 없이 운영체제의 텍스트 엔진으로 바로 그립니다. 1MB 문서도 0.5초 안에 열리고, 다른 편집기에서 고쳐 저장하면 읽던 자리 그대로 새로 그립니다.</p>
         </article>
         <article class="feature-card">
           <div class="feature-icon"><svg viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></div>
-          <h3 class="feature-title">Quick Look</h3>
-          <p class="feature-desc">Finder에서 .md 파일을 고르고 스페이스바만 누르면 같은 렌더러로 미리 봅니다. 미리보기 안에서도 그림을 크게 볼 수 있습니다.</p>
+          <h3 class="feature-title">Finder·탐색기 미리보기</h3>
+          <p class="feature-desc">앱을 열지 않고도 .md 파일을 같은 렌더러로 봅니다. Mac은 Finder에서 스페이스바(Quick Look), Windows는 탐색기의 미리보기 창(Alt+P)입니다.</p>
         </article>
         <article class="feature-card">
           <div class="feature-icon"><svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
@@ -122,7 +135,7 @@
     <div class="container">
       <div class="section-header">
         <h2 class="section-title">macOS에 자연스럽게</h2>
-        <p class="section-desc">시스템의 밝은·어두운 모드를 따르고, 앱을 열지 않아도 Finder에서 바로 봅니다.</p>
+        <p class="section-desc">시스템의 밝은·어두운 모드를 따르고, 앱을 열지 않아도 Finder에서 바로 봅니다. 아래는 macOS 화면입니다.</p>
       </div>
 
       <div class="gallery-grid">
@@ -151,13 +164,17 @@
     <div class="container">
       <div class="section-header">
         <h2 class="section-title">설치</h2>
-        <p class="section-desc">macOS 13 이상, Apple Silicon(M1 이후) Mac에서 동작합니다. 화면은 Mac의 언어 설정에 따라 한국어 또는 영어로 나옵니다.</p>
+        <p class="section-desc">macOS와 Windows에서 동작합니다. 화면은 한국어와 영어를 지원합니다.</p>
       </div>
 
+      <div class="install-platforms">
+      <div id="install-mac" class="install-platform">
+        <h3 class="install-platform-title">macOS</h3>
+        <p class="install-platform-req">macOS 13 이상, Apple Silicon(M1 이후) Mac</p>
       <div class="install-grid">
         <div class="install-card">
           <span class="install-badge">방법 1</span>
-          <h3 class="install-card-title">내려받아 설치</h3>
+          <h4 class="install-card-title">내려받아 설치</h4>
           <ol class="steps">
             <li><p><a href="https://github.com/aman-soft-lab/markglass/releases/latest/download/Markglass.dmg">Markglass.dmg</a>를 내려받아 엽니다.</p></li>
             <li><p><strong>Markglass</strong>를 <strong>응용 프로그램</strong> 폴더로 끌어다 놓습니다.</p></li>
@@ -169,7 +186,7 @@
 
         <div class="install-card">
           <span class="install-badge">방법 2</span>
-          <h3 class="install-card-title">터미널 한 줄 설치</h3>
+          <h4 class="install-card-title">터미널 한 줄 설치</h4>
           <p class="install-note">터미널에 붙여 넣으면 최신 판을 받아 응용 프로그램 폴더에 설치하고 Quick Look까지 등록합니다. 위의 확인 과정이 필요 없습니다.</p>
           <div class="code-box">
             <code id="install-cmd">curl -fsSL https://aman-soft-lab.github.io/markglass/install.sh | bash</code>
@@ -179,6 +196,34 @@
         </div>
       </div>
       <p class="install-note small install-footnote">업데이트한 뒤 처음 Quick Look을 쓸 때 "이전에 열었던 버전과 다릅니다" 창이 뜨면 <strong>그래도 열기</strong>를 누르세요. 판이 바뀔 때마다 한 번씩 뜹니다.</p>
+      </div>
+
+      <div id="install-win" class="install-platform">
+        <h3 class="install-platform-title">Windows</h3>
+        <p class="install-platform-req">Windows 10 이상, 64비트(x64)</p>
+      <div class="install-grid">
+        <div class="install-card">
+          <span class="install-badge">방법 1</span>
+          <h4 class="install-card-title">설치 파일</h4>
+          <ol class="steps">
+            <li><p><a href="https://github.com/aman-soft-lab/markglass/releases/download/windows-v1.0.0/Markglass-Setup-1.0.0.exe" data-release-asset="exe">설치 파일(.exe)</a>을 내려받아 실행합니다. 관리자 권한은 필요 없습니다.</p></li>
+            <li><p>"Windows의 PC 보호" 창이 뜨면 <strong>추가 정보 → 실행</strong>을 누르세요.</p></li>
+            <li><p>.md 기본 앱으로 설정할지 물으면 <strong>기본 앱으로 설정</strong>을 누르고, 이어서 열리는 Windows 설정에서 .md에 Markglass를 고르세요.</p></li>
+            <li><p>탐색기 미리보기는 처음에 꺼져 있습니다. Markglass 설정(<strong>Ctrl+,</strong>)에서 켠 뒤 탐색기에서 <strong>Alt+P</strong>를 누르세요.</p></li>
+          </ol>
+          <p class="install-note small">Markglass는 코드 서명을 하지 않은 앱이라 확인 창이 뜰 수 있습니다. 새 판이 나오면 새 설치 파일을 실행하세요. 설정은 그대로 남습니다.</p>
+        </div>
+
+        <div class="install-card">
+          <span class="install-badge">방법 2</span>
+          <h4 class="install-card-title">설치 없이 쓰기</h4>
+          <p class="install-note"><a href="https://github.com/aman-soft-lab/markglass/releases/download/windows-v1.0.0/Markglass-1.0.0-x64-portable.zip" data-release-asset="zip">포터블 zip</a>을 풀고 <strong>Markglass.exe</strong>를 실행합니다.</p>
+          <p class="install-note small">지우기 전에는 설정에서 탐색기 미리보기를 끄세요. 받은 파일이 맞는지는 <a href="https://github.com/aman-soft-lab/markglass/releases/tag/windows-v1.0.0" data-release-link="win">릴리스 페이지</a>의 .sha256 파일로 확인할 수 있습니다.</p>
+        </div>
+      </div>
+      <p class="install-note small install-footnote">Windows판은 아직 XY 차트·Sankey·C4·칸반 다이어그램을 코드로 보여 주고, 드문 LaTeX 명령 일부를 지원하지 않습니다.</p>
+      </div>
+      </div>
     </div>
   </section>
 
@@ -191,14 +236,17 @@
       </div>
       <div class="shortcuts-wrap">
         <table class="shortcuts-table">
-          <tr><td><kbd>⌘F</kbd> <kbd>⌘G</kbd></td><td>찾기 / 다음 결과</td></tr>
-          <tr><td><kbd>⌘E</kbd></td><td>선택한 글자로 찾기</td></tr>
-          <tr><td><kbd>⇧⌘F</kbd></td><td>찾은 줄 모아 보기</td></tr>
-          <tr><td><kbd>⇧⌘T</kbd></td><td>목차 보기·숨기기</td></tr>
-          <tr><td><kbd>⌘[</kbd> <kbd>⌘]</kbd></td><td>뒤로 / 앞으로 (링크·목차로 옮기기 전 자리로)</td></tr>
-          <tr><td><kbd>⌘=</kbd> <kbd>⌘-</kbd> <kbd>⌘0</kbd></td><td>확대 / 축소 / 실제 크기</td></tr>
-          <tr><td><kbd>⌥⌘E</kbd></td><td>편집기에서 열기 (처음 한 번 편집기 앱 선택)</td></tr>
-          <tr><td><kbd>⌘P</kbd> <kbd>⇧⌘E</kbd></td><td>프린트 / PDF로 내보내기</td></tr>
+          <thead><tr><th scope="col">동작</th><th scope="col">macOS</th><th scope="col">Windows</th></tr></thead>
+          <tbody>
+          <tr><td>찾기 / 다음 결과</td><td><kbd>⌘F</kbd> <kbd>⌘G</kbd></td><td><kbd>Ctrl+F</kbd> <kbd>Enter</kbd></td></tr>
+          <tr><td>선택한 글자로 찾기</td><td><kbd>⌘E</kbd></td><td><kbd>Ctrl+E</kbd></td></tr>
+          <tr><td>찾은 줄 모아 보기</td><td><kbd>⇧⌘F</kbd></td><td><kbd>Ctrl+Shift+F</kbd></td></tr>
+          <tr><td>목차 보기·숨기기</td><td><kbd>⇧⌘T</kbd></td><td><kbd>Ctrl+T</kbd></td></tr>
+          <tr><td>뒤로 / 앞으로 (링크·목차로 옮기기 전 자리로)</td><td><kbd>⌘[</kbd> <kbd>⌘]</kbd></td><td><kbd>Alt+←</kbd> <kbd>Alt+→</kbd></td></tr>
+          <tr><td>확대 / 축소 / 실제 크기</td><td><kbd>⌘=</kbd> <kbd>⌘-</kbd> <kbd>⌘0</kbd></td><td><kbd>Ctrl++</kbd> <kbd>Ctrl+-</kbd> <kbd>Ctrl+0</kbd></td></tr>
+          <tr><td>편집기에서 열기 (처음 한 번 편집기 앱 선택)</td><td><kbd>⌥⌘E</kbd></td><td><kbd>Ctrl+Alt+E</kbd></td></tr>
+          <tr><td>프린트 / PDF로 내보내기</td><td><kbd>⌘P</kbd> <kbd>⇧⌘E</kbd></td><td><kbd>Ctrl+P</kbd> <kbd>Ctrl+Shift+E</kbd></td></tr>
+          </tbody>
         </table>
       </div>
     </div>
@@ -228,7 +276,8 @@
     <div class="footer-links">
       <a href="https://github.com/aman-soft-lab/markglass/releases">변경 기록</a>
       <a href="#support">후원하기</a>
-      <a href="licenses.txt">오픈소스 라이선스</a>
+      <a href="licenses.txt">오픈소스 라이선스 (macOS)</a>
+      <a href="licenses-windows.txt">오픈소스 라이선스 (Windows)</a>
       <a href="mailto:amansoftlab@gmail.com">amansoftlab@gmail.com</a>
     </div>
     <div>© 2026 아만소프트 (amansoft)</div>
@@ -239,6 +288,6 @@
   </div>
 </footer>
 
-<script src="assets/site.js"></script>
+<script src="assets/site.js?v=2"></script>
 </body>
 </html>

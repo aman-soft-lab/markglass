@@ -4,17 +4,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Markglass — A simple, fast Markdown viewer</title>
-  <meta name="description" content="A simple, fast Markdown viewer for macOS. Even a 1 MB document opens in under half a second. Tables, math, Mermaid diagrams, Quick Look and PDF export. Free.">
+  <meta name="description" content="A simple, fast Markdown viewer for macOS and Windows. Even a 1 MB document opens in under half a second. Tables, math, Mermaid diagrams, Finder and File Explorer previews, and PDF export. Free.">
   <link rel="alternate" hreflang="ko" href="https://aman-soft-lab.github.io/markglass/">
   <link rel="alternate" hreflang="en" href="https://aman-soft-lab.github.io/markglass/en/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Markglass — A simple, fast Markdown viewer">
-  <meta property="og:description" content="A simple, fast Markdown viewer for macOS. Free.">
+  <meta property="og:description" content="A simple, fast Markdown viewer for macOS and Windows. Free.">
   <meta property="og:image" content="https://aman-soft-lab.github.io/markglass/assets/og-en.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="../assets/style.css?v=2">
 </head>
 <body>
 
@@ -35,21 +35,34 @@
     <div class="container">
       <img class="hero-icon" src="../assets/icon-512.png" alt="Markglass icon" width="112" height="112">
       <h1 class="hero-title">The <span class="accent">simple, fast</span> Markdown viewer.</h1>
-      <p class="hero-subtitle">Only what you need to read. Even 1&nbsp;MB files open in half a&nbsp;second. <br>Tables, math and diagrams, rendered exactly to&nbsp;spec.</p>
+      <p class="hero-subtitle">Only what you need to read. Even 1&nbsp;MB files open in half a&nbsp;second. <br>Tables, math and diagrams, rendered exactly to&nbsp;spec, on macOS and&nbsp;Windows.</p>
 
       <div class="hero-pillars">
         <span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>Picks up right where you left off</span>
         <span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Math, Mermaid &amp; HTML tables</span>
-        <span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Press Space in Finder to preview</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>Previews in Finder &amp; File Explorer</span>
       </div>
 
       <div class="hero-cta">
-        <a href="https://github.com/aman-soft-lab/markglass/releases/latest/download/Markglass.dmg" class="btn-primary btn-lg">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><polyline points="7 10 12 15 17 10"/><path d="M5 21h14"/></svg>
-          Download <span data-release-ver>v1.0.8</span>
-        </a>
-        <p class="hero-release"><span data-release-ver>v1.0.8</span> · Released <time data-release-date datetime="2026-12-27">December 27, 2026</time> · <a href="https://github.com/aman-soft-lab/markglass/releases/latest" data-release-link>What’s new</a></p>
-        <p class="hero-meta">macOS 13+ · Apple Silicon · Free · English &amp; Korean · <a href="#install">How to install</a></p>
+        <div class="hero-downloads">
+          <div class="hero-dl hero-dl-mac">
+            <a href="https://github.com/aman-soft-lab/markglass/releases/latest/download/Markglass.dmg" data-release-asset="dmg" class="btn-primary btn-lg">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><polyline points="7 10 12 15 17 10"/><path d="M5 21h14"/></svg>
+              Download for macOS
+            </a>
+            <p class="hero-release"><span data-release-ver="mac">v1.0.8</span> · Released <time data-release-date="mac" datetime="2026-12-27">December 27, 2026</time> · <a href="https://github.com/aman-soft-lab/markglass/releases/latest" data-release-link="mac">What’s new</a></p>
+            <p class="hero-meta">macOS 13+ · Apple Silicon</p>
+          </div>
+          <div class="hero-dl hero-dl-win">
+            <a href="https://github.com/aman-soft-lab/markglass/releases/download/windows-v1.0.0/Markglass-Setup-1.0.0.exe" data-release-asset="exe" class="btn-primary btn-lg">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><polyline points="7 10 12 15 17 10"/><path d="M5 21h14"/></svg>
+              Download for Windows
+            </a>
+            <p class="hero-release"><span data-release-ver="win">v1.0.0</span> · Released <time data-release-date="win" datetime="2026-12-31">December 31, 2026</time> · <a href="https://github.com/aman-soft-lab/markglass/releases/tag/windows-v1.0.0" data-release-link="win">What’s new</a></p>
+            <p class="hero-meta">Windows 10+ · 64-bit (x64)</p>
+          </div>
+        </div>
+        <p class="hero-meta">Free · English &amp; Korean · <a href="#install">How to install</a></p>
       </div>
 
       <div class="shot shot-hero">
@@ -69,12 +82,12 @@
         <article class="feature-card">
           <div class="feature-icon"><svg viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
           <h3 class="feature-title">Native renderer</h3>
-          <p class="feature-desc">Most documents are drawn directly with the macOS text engine, no web view needed. A 1&nbsp;MB document opens in under half a second, and when you save changes in your editor it refreshes without losing your place.</p>
+          <p class="feature-desc">Most documents are drawn directly with the system’s own text engine, no web view needed. A 1&nbsp;MB document opens in under half a second, and when you save changes in your editor it refreshes without losing your place.</p>
         </article>
         <article class="feature-card">
           <div class="feature-icon"><svg viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></div>
-          <h3 class="feature-title">Quick Look</h3>
-          <p class="feature-desc">Select a .md file in Finder and press Space for a preview drawn by the same renderer. You can even zoom into images inside the preview.</p>
+          <h3 class="feature-title">Finder &amp; Explorer previews</h3>
+          <p class="feature-desc">See .md files drawn by the same renderer without opening the app: press Space in Finder (Quick Look) on a Mac, or use the File Explorer preview pane (Alt+P) on Windows.</p>
         </article>
         <article class="feature-card">
           <div class="feature-icon"><svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
@@ -104,7 +117,7 @@
     <div class="container">
       <div class="section-header">
         <h2 class="section-title">At home on macOS</h2>
-        <p class="section-desc">Follows your light or dark appearance, and works right in Finder without opening the app.</p>
+        <p class="section-desc">Follows your light or dark appearance, and works right in Finder without opening the app. Shown here on macOS.</p>
       </div>
 
       <div class="gallery-grid">
@@ -132,13 +145,17 @@
     <div class="container">
       <div class="section-header">
         <h2 class="section-title">Install</h2>
-        <p class="section-desc">Requires macOS 13 or later on an Apple Silicon (M1 or newer) Mac. The interface is in English and Korean, following your Mac’s language.</p>
+        <p class="section-desc">Runs on macOS and Windows. The interface is available in English and Korean.</p>
       </div>
 
+      <div class="install-platforms">
+      <div id="install-mac" class="install-platform">
+        <h3 class="install-platform-title">macOS</h3>
+        <p class="install-platform-req">macOS 13 or later on an Apple Silicon (M1 or newer) Mac</p>
       <div class="install-grid">
         <div class="install-card">
           <span class="install-badge">OPTION 1</span>
-          <h3 class="install-card-title">Download</h3>
+          <h4 class="install-card-title">Download</h4>
           <ol class="steps">
             <li><p>Download and open <a href="https://github.com/aman-soft-lab/markglass/releases/latest/download/Markglass.dmg">Markglass.dmg</a>.</p></li>
             <li><p>Drag <strong>Markglass</strong> into your <strong>Applications</strong> folder.</p></li>
@@ -150,7 +167,7 @@
 
         <div class="install-card">
           <span class="install-badge">OPTION 2</span>
-          <h3 class="install-card-title">One-line install</h3>
+          <h4 class="install-card-title">One-line install</h4>
           <p class="install-note">Paste this into Terminal. It downloads the latest version, installs it in Applications and registers Quick Look, with no confirmation step.</p>
           <div class="code-box">
             <code id="install-cmd">curl -fsSL https://aman-soft-lab.github.io/markglass/install.sh | bash</code>
@@ -160,6 +177,34 @@
         </div>
       </div>
       <p class="install-note small install-footnote">After an update, the first time you use Quick Look macOS may say the extension differs from the version you opened before. Click <strong>Open Anyway</strong>. This happens once per version.</p>
+      </div>
+
+      <div id="install-win" class="install-platform">
+        <h3 class="install-platform-title">Windows</h3>
+        <p class="install-platform-req">Windows 10 or later, 64-bit (x64)</p>
+      <div class="install-grid">
+        <div class="install-card">
+          <span class="install-badge">OPTION 1</span>
+          <h4 class="install-card-title">Installer</h4>
+          <ol class="steps">
+            <li><p>Download and run the <a href="https://github.com/aman-soft-lab/markglass/releases/download/windows-v1.0.0/Markglass-Setup-1.0.0.exe" data-release-asset="exe">installer (.exe)</a>. No administrator rights are needed.</p></li>
+            <li><p>If you see “Windows protected your PC”, choose <strong>More info → Run anyway</strong>.</p></li>
+            <li><p>When asked whether to make Markglass the default app, click <strong>Set as default</strong>, then choose Markglass for .md in the Windows Settings page that opens.</p></li>
+            <li><p>The File Explorer preview is off at first. Turn it on in Markglass Settings (<strong>Ctrl+,</strong>), then press <strong>Alt+P</strong> in File Explorer.</p></li>
+          </ol>
+          <p class="install-note small">Markglass is not code-signed, so Windows may ask you to confirm. To update, run the new installer. Your settings are kept.</p>
+        </div>
+
+        <div class="install-card">
+          <span class="install-badge">OPTION 2</span>
+          <h4 class="install-card-title">Portable</h4>
+          <p class="install-note">Extract the <a href="https://github.com/aman-soft-lab/markglass/releases/download/windows-v1.0.0/Markglass-1.0.0-x64-portable.zip" data-release-asset="zip">portable zip</a> and run <strong>Markglass.exe</strong>.</p>
+          <p class="install-note small">Before deleting it, turn off the File Explorer preview in Settings. You can check your download against the .sha256 files on the <a href="https://github.com/aman-soft-lab/markglass/releases/tag/windows-v1.0.0" data-release-link="win">release page</a>.</p>
+        </div>
+      </div>
+      <p class="install-note small install-footnote">On Windows, XY chart, Sankey, C4 and kanban diagrams are shown as code for now, and some rare LaTeX commands are not supported.</p>
+      </div>
+      </div>
     </div>
   </section>
 
@@ -171,14 +216,17 @@
       </div>
       <div class="shortcuts-wrap">
         <table class="shortcuts-table">
-          <tr><td><kbd>⌘F</kbd> <kbd>⌘G</kbd></td><td>Find / next match</td></tr>
-          <tr><td><kbd>⌘E</kbd></td><td>Use selection for find</td></tr>
-          <tr><td><kbd>⇧⌘F</kbd></td><td>List all matching lines</td></tr>
-          <tr><td><kbd>⇧⌘T</kbd></td><td>Show or hide the outline</td></tr>
-          <tr><td><kbd>⌘[</kbd> <kbd>⌘]</kbd></td><td>Back / forward (to where you were before a jump)</td></tr>
-          <tr><td><kbd>⌘=</kbd> <kbd>⌘-</kbd> <kbd>⌘0</kbd></td><td>Zoom in / zoom out / actual size</td></tr>
-          <tr><td><kbd>⌥⌘E</kbd></td><td>Open in your editor (pick one the first time)</td></tr>
-          <tr><td><kbd>⌘P</kbd> <kbd>⇧⌘E</kbd></td><td>Print / export as PDF</td></tr>
+          <thead><tr><th scope="col">Action</th><th scope="col">macOS</th><th scope="col">Windows</th></tr></thead>
+          <tbody>
+          <tr><td>Find / next match</td><td><kbd>⌘F</kbd> <kbd>⌘G</kbd></td><td><kbd>Ctrl+F</kbd> <kbd>Enter</kbd></td></tr>
+          <tr><td>Use selection for find</td><td><kbd>⌘E</kbd></td><td><kbd>Ctrl+E</kbd></td></tr>
+          <tr><td>List all matching lines</td><td><kbd>⇧⌘F</kbd></td><td><kbd>Ctrl+Shift+F</kbd></td></tr>
+          <tr><td>Show or hide the outline</td><td><kbd>⇧⌘T</kbd></td><td><kbd>Ctrl+T</kbd></td></tr>
+          <tr><td>Back / forward (to where you were before a jump)</td><td><kbd>⌘[</kbd> <kbd>⌘]</kbd></td><td><kbd>Alt+←</kbd> <kbd>Alt+→</kbd></td></tr>
+          <tr><td>Zoom in / zoom out / actual size</td><td><kbd>⌘=</kbd> <kbd>⌘-</kbd> <kbd>⌘0</kbd></td><td><kbd>Ctrl++</kbd> <kbd>Ctrl+-</kbd> <kbd>Ctrl+0</kbd></td></tr>
+          <tr><td>Open in your editor (pick one the first time)</td><td><kbd>⌥⌘E</kbd></td><td><kbd>Ctrl+Alt+E</kbd></td></tr>
+          <tr><td>Print / export as PDF</td><td><kbd>⌘P</kbd> <kbd>⇧⌘E</kbd></td><td><kbd>Ctrl+P</kbd> <kbd>Ctrl+Shift+E</kbd></td></tr>
+          </tbody>
         </table>
       </div>
     </div>
@@ -189,7 +237,8 @@
   <div class="container footer-inner">
     <div class="footer-links">
       <a href="https://github.com/aman-soft-lab/markglass/releases">Release notes</a>
-      <a href="../licenses.txt">Open source licenses</a>
+      <a href="../licenses.txt">Open source licenses (macOS)</a>
+      <a href="../licenses-windows.txt">Open source licenses (Windows)</a>
       <a href="mailto:amansoftlab@gmail.com">amansoftlab@gmail.com</a>
     </div>
     <div>© 2026 amansoft</div>
@@ -200,6 +249,6 @@
   </div>
 </footer>
 
-<script src="../assets/site.js"></script>
+<script src="../assets/site.js?v=2"></script>
 </body>
 </html>

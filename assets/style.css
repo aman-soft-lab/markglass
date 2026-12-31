@@ -136,6 +136,15 @@ img { display: block; max-width: 100%; height: auto; }
 .hero-pillars span { display: inline-flex; align-items: center; gap: 6px; }
 .hero-pillars svg { width: 15px; height: 15px; stroke: var(--accent); }
 .hero-cta { display: flex; flex-direction: column; align-items: center; gap: 12px; margin-bottom: 56px; }
+.hero-downloads { display: flex; flex-wrap: wrap; justify-content: center; gap: 28px 44px; }
+.hero-dl { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.hero-dl .btn-primary { min-width: 250px; }
+/* 방문자의 OS 가 아닌 쪽은 앞에 나서지 않게 (is-win 은 site.js 가 붙인다) */
+.is-win .hero-dl-win { order: -1; }
+html:not(.is-win) .hero-dl-win .btn-primary, .is-win .hero-dl-mac .btn-primary {
+  background: var(--bg-card); color: var(--text-primary);
+  box-shadow: inset 0 0 0 1px var(--border-strong);
+}
 .hero-release { font-size: 0.85rem; color: var(--text-secondary); margin-top: -2px; }
 .hero-release a { text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
 .hero-meta { font-size: 0.85rem; color: var(--text-tertiary); }
@@ -180,6 +189,11 @@ img { display: block; max-width: 100%; height: auto; }
 .gallery-item .shot { border-radius: var(--radius-md); box-shadow: var(--shadow-card); }
 
 /* 5. 설치 */
+.install-platforms { display: flex; flex-direction: column; gap: 72px; }
+.is-win #install-win { order: -1; }
+.install-platform { scroll-margin-top: calc(var(--nav-height) + 24px); }
+.install-platform-title { font-size: 1.5rem; font-weight: 700; letter-spacing: -0.02em; line-height: 1.3; }
+.install-platform-req { font-size: 0.94rem; color: var(--text-secondary); margin-bottom: 20px; }
 .install-grid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 28px; align-items: start; }
 .install-card {
   background: var(--bg-card); border: 1px solid var(--border-subtle);
@@ -221,15 +235,16 @@ img { display: block; max-width: 100%; height: auto; }
 
 /* 6. 단축키 */
 .shortcuts-wrap {
-  max-width: 720px; margin: 0 auto;
+  max-width: 860px; margin: 0 auto;
   background: var(--bg-card); border: 1px solid var(--border-subtle);
   border-radius: var(--radius-md); overflow: hidden; box-shadow: var(--shadow-card);
 }
 .shortcuts-table { width: 100%; border-collapse: collapse; }
 .shortcuts-table tr:not(:last-child) td { border-bottom: 1px solid var(--border-subtle); }
 .shortcuts-table td { padding: 15px 24px; font-size: 0.95rem; }
-.shortcuts-table td:first-child { width: 210px; white-space: nowrap; }
-.shortcuts-table td:last-child { color: var(--text-secondary); }
+.shortcuts-table th { padding: 12px 24px; text-align: left; font-size: 0.85rem; font-weight: 600; color: var(--text-secondary); background: var(--bg-subtle); border-bottom: 1px solid var(--border-subtle); }
+.shortcuts-table td:first-child { color: var(--text-secondary); word-break: keep-all; }
+.shortcuts-table kbd { white-space: nowrap; margin: 2px 0; }
 kbd {
   display: inline-block; padding: 3px 8px;
   font-size: 0.82rem; font-weight: 600; line-height: 1.3;
@@ -271,8 +286,8 @@ kbd {
   .section { padding: 68px 0; }
   .features-grid, .gallery-grid { grid-template-columns: minmax(0, 1fr); }
   .install-card { padding: 24px 20px; }
-  .shortcuts-table td { padding: 13px 16px; font-size: 0.88rem; }
-  .shortcuts-table td:first-child { width: 140px; }
+  .shortcuts-table th, .shortcuts-table td { padding: 11px 10px; font-size: 0.84rem; }
+  .shortcuts-table kbd { padding: 2px 5px; font-size: 0.72rem; }
   .topbar .btn-primary { padding: 7px 14px; font-size: 0.82rem; }
   .lang-toggle .active, .lang-toggle .sep { display: none; }
   .footer-inner { flex-direction: column; align-items: flex-start; }

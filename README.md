@@ -5,14 +5,14 @@
 <h1 align="center">Markglass</h1>
 
 <p align="center">
-  심플하고 빠른 macOS 마크다운 뷰어<br>
-  The simple, fast Markdown viewer for macOS
+  심플하고 빠른 macOS·Windows 마크다운 뷰어<br>
+  The simple, fast Markdown viewer for macOS and Windows
 </p>
 
 <p align="center">
   <a href="https://aman-soft-lab.github.io/markglass/"><strong>사이트</strong></a> ·
   <a href="https://aman-soft-lab.github.io/markglass/en/"><strong>Website (English)</strong></a> ·
-  <a href="https://github.com/aman-soft-lab/markglass/releases/latest"><strong>다운로드 / Download</strong></a>
+  <a href="https://github.com/aman-soft-lab/markglass/releases"><strong>다운로드 / Download</strong></a>
 </p>
 
 <p align="center">
@@ -21,14 +21,16 @@
 
 ## 소개
 
-Markglass는 읽는 데 필요한 것만 담은 macOS 마크다운 뷰어입니다.
+Markglass는 읽는 데 필요한 것만 담은 macOS·Windows 마크다운 뷰어입니다.
 
 - **빠른 네이티브 렌더러**: 1MB 문서도 0.5초 안에 열립니다.
 - **표·수식·다이어그램**: 확장 문법, LaTeX 수식, Mermaid 다이어그램, 코드 강조, README에 흔한 HTML 표까지 그대로 보여 줍니다.
-- **Quick Look**: Finder에서 .md 파일을 고르고 스페이스바를 누르면 같은 렌더러로 미리 봅니다.
+- **Finder·탐색기 미리보기**: Mac은 Finder에서 스페이스바(Quick Look), Windows는 탐색기의 미리보기 창(Alt+P)에서 같은 렌더러로 미리 봅니다.
 - **찾기·목차·링크 미리보기**, **PDF 내보내기**, **서식 그대로 복사**, **읽던 자리 기억**
 
 ## 설치
+
+### macOS
 
 macOS 13 이상, Apple Silicon Mac에서 동작합니다. 화면은 한국어·영어이며 Mac의 언어 설정을 따릅니다.
 
@@ -42,6 +44,16 @@ macOS 13 이상, Apple Silicon Mac에서 동작합니다. 화면은 한국어·�
 curl -fsSL https://aman-soft-lab.github.io/markglass/install.sh | bash
 ```
 스크립트 내용은 [install.sh](install.sh)에서 볼 수 있습니다.
+
+### Windows
+
+Windows 10 이상, 64비트(x64)에서 동작합니다. 화면은 한국어·영어입니다.
+
+1. [Markglass-Setup-1.0.0.exe](https://github.com/aman-soft-lab/markglass/releases/download/windows-v1.0.0/Markglass-Setup-1.0.0.exe)를 받아 실행합니다. 관리자 권한은 필요 없습니다.
+2. "Windows의 PC 보호" 창이 뜨면 **추가 정보 → 실행**을 누르세요. Markglass는 코드 서명을 하지 않은 앱입니다.
+3. 탐색기 미리보기는 처음에 꺼져 있습니다. Markglass 설정(`Ctrl+,`)에서 켠 뒤 탐색기에서 `Alt+P`를 누르세요.
+
+설치하지 않고 쓰려면 [포터블 zip](https://github.com/aman-soft-lab/markglass/releases/download/windows-v1.0.0/Markglass-1.0.0-x64-portable.zip)을 풀어 `Markglass.exe`를 실행하세요. 변경 사항과 아직 안 되는 것은 [릴리스 페이지](https://github.com/aman-soft-lab/markglass/releases/tag/windows-v1.0.0)에 있습니다.
 
 ## 후원
 
@@ -68,14 +80,16 @@ Markglass는 개인 개발자가 만들고 운영하는 무료 앱입니다.
 
 ## About
 
-Markglass is a Markdown viewer for macOS with only what you need to read.
+Markglass is a Markdown viewer for macOS and Windows with only what you need to read.
 
 - **Fast native renderer**: even 1 MB files open in half a second.
 - **Tables, math and diagrams**: extended syntax, LaTeX math, Mermaid diagrams, syntax highlighting and HTML tables common in READMEs.
-- **Quick Look**: select a .md file in Finder and press Space to preview it with the same renderer.
+- **Finder and File Explorer previews**: press Space in Finder (Quick Look) on a Mac, or use the File Explorer preview pane (Alt+P) on Windows, with the same renderer as the app.
 - **Find, outline and link previews**, **PDF export**, **rich copy**, **remembers where you left off**
 
 ## Install
+
+### macOS
 
 Requires macOS 13 or later on an Apple Silicon Mac. The interface is in English and Korean, following your Mac’s language.
 
@@ -90,6 +104,16 @@ curl -fsSL https://aman-soft-lab.github.io/markglass/install.sh | bash
 ```
 You can read the script first: [install.sh](install.sh).
 
+### Windows
+
+Requires 64-bit (x64) Windows 10 or later. The interface is in English and Korean.
+
+1. Download and run [Markglass-Setup-1.0.0.exe](https://github.com/aman-soft-lab/markglass/releases/download/windows-v1.0.0/Markglass-Setup-1.0.0.exe). No administrator rights are needed.
+2. If you see "Windows protected your PC", choose **More info → Run anyway**. Markglass is not code-signed.
+3. The File Explorer preview is off at first. Turn it on in Markglass Settings (`Ctrl+,`), then press `Alt+P` in File Explorer.
+
+To use it without installing, extract the [portable zip](https://github.com/aman-soft-lab/markglass/releases/download/windows-v1.0.0/Markglass-1.0.0-x64-portable.zip) and run `Markglass.exe`. Changes and known limitations are on the [release page](https://github.com/aman-soft-lab/markglass/releases/tag/windows-v1.0.0).
+
 ## This repository
 
 This repository contains only the website, the install script and the release downloads. The app's source code is not public.
@@ -103,8 +127,8 @@ Markglass does not collect or send any usage data. If a document contains remote
 
 ## 이용 조건 / Terms
 
-Markglass는 현재 무료로 제공되며, 어떠한 보증 없이 "있는 그대로" 배포됩니다. 사용으로 생긴 손해에 대해 개발자는 책임지지 않습니다. 앱에 포함된 오픈소스 구성 요소의 라이선스는 [licenses.txt](licenses.txt)에 있습니다.
-Markglass is currently provided free of charge, "as is", without warranty of any kind. The developer is not liable for any damages arising from its use. Licenses of the open source components bundled in the app are in [licenses.txt](licenses.txt).
+Markglass는 현재 무료로 제공되며, 어떠한 보증 없이 "있는 그대로" 배포됩니다. 사용으로 생긴 손해에 대해 개발자는 책임지지 않습니다. 앱에 포함된 오픈소스 구성 요소의 라이선스는 [licenses.txt](licenses.txt)(macOS)와 [licenses-windows.txt](licenses-windows.txt)(Windows)에 있습니다.
+Markglass is currently provided free of charge, "as is", without warranty of any kind. The developer is not liable for any damages arising from its use. Licenses of the open source components bundled in the app are in [licenses.txt](licenses.txt) (macOS) and [licenses-windows.txt](licenses-windows.txt) (Windows).
 
 ## 연락 / Contact
 
