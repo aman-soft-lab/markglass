@@ -158,6 +158,8 @@ html:not(.is-win) .hero-dl-win .btn-primary, .is-win .hero-dl-mac .btn-primary {
   background: var(--bg-card);
 }
 .shot-hero { max-width: 960px; margin: 0 auto; }
+/* 첫 화면 그림은 방문자의 OS 것만 */
+html:not(.is-win) .shot-hero-win, .is-win .shot-hero-mac { display: none; }
 
 /* 공통 절 */
 .section { padding: 96px 0; }
@@ -182,6 +184,9 @@ html:not(.is-win) .hero-dl-win .btn-primary, .is-win .hero-dl-mac .btn-primary {
 .feature-desc { font-size: 0.92rem; color: var(--text-secondary); line-height: 1.6; word-break: keep-all; }
 
 /* 4. 화면 모음 */
+.screens-platforms { display: flex; flex-direction: column; gap: 64px; }
+.is-win #screens-win { order: -1; }
+.screens-platform-title { font-size: 1.5rem; font-weight: 700; letter-spacing: -0.02em; line-height: 1.3; margin-bottom: 20px; }
 .gallery-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px 28px; }
 .gallery-item figcaption { margin-top: 14px; padding-left: 4px; }
 .gallery-item .label { display: block; font-size: 0.98rem; font-weight: 600; }

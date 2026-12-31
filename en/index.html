@@ -14,7 +14,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/style.css?v=2">
+  <link rel="stylesheet" href="../assets/style.css?v=3">
 </head>
 <body>
 
@@ -65,8 +65,11 @@
         <p class="hero-meta">Free · English &amp; Korean · <a href="#install">How to install</a></p>
       </div>
 
-      <div class="shot shot-hero">
+      <div class="shot shot-hero shot-hero-mac">
         <img src="../assets/shots/hero-en.jpg" width="1600" height="1000" alt="Markglass window with an outline sidebar and a rendered trip plan with a table, checklist and math">
+      </div>
+      <div class="shot shot-hero shot-hero-win">
+        <img src="../assets/shots/hero-win-en.jpg" width="1600" height="1000" loading="lazy" alt="Markglass for Windows with an outline sidebar and a rendered trip plan with a table and checklist">
       </div>
     </div>
   </section>
@@ -116,10 +119,13 @@
   <section id="screens" class="section">
     <div class="container">
       <div class="section-header">
-        <h2 class="section-title">At home on macOS</h2>
-        <p class="section-desc">Follows your light or dark appearance, and works right in Finder without opening the app. Shown here on macOS.</p>
+        <h2 class="section-title">At home on macOS and Windows</h2>
+        <p class="section-desc">Follows your light or dark appearance, with the look and shortcuts you expect on each system.</p>
       </div>
 
+      <div class="screens-platforms">
+      <div id="screens-mac" class="screens-platform">
+        <h3 class="screens-platform-title">macOS</h3>
       <div class="gallery-grid">
         <figure class="gallery-item">
           <div class="shot"><img src="../assets/shots/dark-en.jpg" width="1600" height="1000" loading="lazy" alt="Markglass window in dark mode"></div>
@@ -137,6 +143,30 @@
           <div class="shot"><img src="../assets/shots/zoom-en.jpg" width="1600" height="1000" loading="lazy" alt="A Mermaid diagram enlarged over the document"></div>
           <figcaption><span class="label">Image viewer</span><span class="note">Click any image, diagram or equation to enlarge it. Zoom, flip through, copy or save.</span></figcaption>
         </figure>
+      </div>
+      </div>
+
+      <div id="screens-win" class="screens-platform">
+        <h3 class="screens-platform-title">Windows</h3>
+      <div class="gallery-grid">
+        <figure class="gallery-item">
+          <div class="shot"><img src="../assets/shots/dark-win-en.jpg" width="1600" height="1000" loading="lazy" alt="Markglass for Windows in dark mode"></div>
+          <figcaption><span class="label">Dark mode</span><span class="note">Follows the system setting, or pick one in the app. Choose from three themes.</span></figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <div class="shot"><img src="../assets/shots/math-win-en.jpg" width="1600" height="1000" loading="lazy" alt="Markglass for Windows showing an equation, a Mermaid diagram and highlighted code"></div>
+          <figcaption><span class="label">Math, diagrams &amp; code</span><span class="note">LaTeX math and Mermaid diagrams are drawn natively by Windows, with no web view.</span></figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <div class="shot"><img src="../assets/shots/find-win-en.jpg" width="1600" height="1000" loading="lazy" alt="Find bar in Markglass for Windows with highlighted matches and per-section counts in the outline"></div>
+          <figcaption><span class="label">Find</span><span class="note">See matches as scroll bar marks and per-section counts in the outline. Regular expressions work too.</span></figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <div class="shot"><img src="../assets/shots/zoom-win-en.jpg" width="1600" height="1000" loading="lazy" alt="A Mermaid diagram enlarged in Markglass for Windows"></div>
+          <figcaption><span class="label">Image viewer</span><span class="note">Click any image, diagram or equation to enlarge it. Zoom, flip through, copy or save.</span></figcaption>
+        </figure>
+      </div>
+      </div>
       </div>
     </div>
   </section>

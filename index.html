@@ -29,7 +29,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
-  <link rel="stylesheet" href="assets/style.css?v=2">
+  <link rel="stylesheet" href="assets/style.css?v=3">
 </head>
 <body>
 
@@ -81,8 +81,11 @@
         <p class="hero-meta">무료 · 한국어·영어 · <a href="#install">설치 방법</a></p>
       </div>
 
-      <div class="shot shot-hero">
+      <div class="shot shot-hero shot-hero-mac">
         <img src="assets/shots/hero-ko.jpg" width="1600" height="1000" alt="Markglass 창: 왼쪽에 목차, 오른쪽에 표·체크리스트·수식이 렌더링된 여행 계획 문서">
+      </div>
+      <div class="shot shot-hero shot-hero-win">
+        <img src="assets/shots/hero-win-ko.jpg" width="1600" height="1000" loading="lazy" alt="Windows용 Markglass 창: 왼쪽에 목차, 오른쪽에 표와 체크리스트가 렌더링된 여행 계획 문서">
       </div>
     </div>
   </section>
@@ -134,10 +137,13 @@
   <section id="screens" class="section">
     <div class="container">
       <div class="section-header">
-        <h2 class="section-title">macOS에 자연스럽게</h2>
-        <p class="section-desc">시스템의 밝은·어두운 모드를 따르고, 앱을 열지 않아도 Finder에서 바로 봅니다. 아래는 macOS 화면입니다.</p>
+        <h2 class="section-title">macOS에도 Windows에도 자연스럽게</h2>
+        <p class="section-desc">시스템의 밝은·어두운 모드를 따르고, 운영체제마다 익숙한 모습과 단축키로 동작합니다.</p>
       </div>
 
+      <div class="screens-platforms">
+      <div id="screens-mac" class="screens-platform">
+        <h3 class="screens-platform-title">macOS</h3>
       <div class="gallery-grid">
         <figure class="gallery-item">
           <div class="shot"><img src="assets/shots/dark-ko.jpg" width="1600" height="1000" loading="lazy" alt="어두운 모드의 Markglass 창"></div>
@@ -155,6 +161,30 @@
           <div class="shot"><img src="assets/shots/zoom-ko.jpg" width="1600" height="1000" loading="lazy" alt="Mermaid 다이어그램을 문서 위에 크게 띄운 화면"></div>
           <figcaption><span class="label">그림 크게 보기</span><span class="note">그림·다이어그램·수식을 누르면 크게 뜹니다. 확대하고, 앞뒤로 넘겨 보고, 복사·저장할 수 있습니다.</span></figcaption>
         </figure>
+      </div>
+      </div>
+
+      <div id="screens-win" class="screens-platform">
+        <h3 class="screens-platform-title">Windows</h3>
+      <div class="gallery-grid">
+        <figure class="gallery-item">
+          <div class="shot"><img src="assets/shots/dark-win-ko.jpg" width="1600" height="1000" loading="lazy" alt="Windows 어두운 모드의 Markglass 창"></div>
+          <figcaption><span class="label">어두운 모드</span><span class="note">시스템 설정을 따르거나 앱에서 직접 고릅니다. 테마도 세 가지 중에서 고를 수 있습니다.</span></figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <div class="shot"><img src="assets/shots/math-win-ko.jpg" width="1600" height="1000" loading="lazy" alt="수식, Mermaid 다이어그램, 색칠된 코드가 한 화면에 보이는 Windows용 Markglass 창"></div>
+          <figcaption><span class="label">수식·다이어그램·코드</span><span class="note">LaTeX 수식과 Mermaid 다이어그램도 웹뷰 없이 Windows가 직접 그립니다.</span></figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <div class="shot"><img src="assets/shots/find-win-ko.jpg" width="1600" height="1000" loading="lazy" alt="Windows용 Markglass의 찾기 막대와 강조된 검색 결과, 목차에 표시된 절별 결과 수"></div>
+          <figcaption><span class="label">찾기</span><span class="note">찾은 곳이 스크롤 막대 눈금과 목차의 절별 개수로 보입니다. 정규식도 됩니다.</span></figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <div class="shot"><img src="assets/shots/zoom-win-ko.jpg" width="1600" height="1000" loading="lazy" alt="Windows용 Markglass에서 Mermaid 다이어그램을 크게 띄운 화면"></div>
+          <figcaption><span class="label">그림 크게 보기</span><span class="note">그림·다이어그램·수식을 누르면 크게 뜹니다. 확대하고, 앞뒤로 넘겨 보고, 복사·저장할 수 있습니다.</span></figcaption>
+        </figure>
+      </div>
+      </div>
       </div>
     </div>
   </section>
